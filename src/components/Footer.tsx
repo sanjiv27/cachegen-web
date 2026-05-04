@@ -1,5 +1,5 @@
 const LINKS = {
-  github: 'https://github.com/placeholder/cachegen',
+  github: 'https://github.com/Khiem17204/cachegen',
   paper:  'https://arxiv.org/abs/2310.07240',
   slides: '#',
   report: '#',

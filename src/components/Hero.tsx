@@ -201,7 +201,7 @@ export default function Hero() {
             Explore Simulator
           </a>
           <a
-            href="https://github.com/placeholder/cachegen"
+            href="https://github.com/Khiem17204/cachegen"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 bg-white/10 backdrop-blur-sm text-white font-medium rounded-xl border border-white/20 hover:bg-white/15 transition-all hover:-translate-y-0.5 text-sm"
